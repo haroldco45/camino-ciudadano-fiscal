@@ -1,6 +1,12 @@
 {
- "actualizado": "2026-12-04T07:27:27.947Z",
+ "actualizado": "2026-12-05T13:54:53.109Z",
  "noticias": [
+  {
+   "titulo": "Luz Adriana Camargo Garzón",
+   "fuente": "El Pilón",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtMVprV2tzRWFkQWx6M2J4TElJWDF1UzVEdDktU1BJUjNrTGVtTDQ2MzEzcHJ6ay15UHA4d1JmTEQ4Q2VGRmZVSUtldWpDS3BGdVVDSlVDa0pmcVpXNnVuZjFESQ?oc=5",
+   "fecha": "2026-12-05T11:26:11.000Z"
+  },
   {
    "titulo": "Convocan una velatón con organizaciones de víctimas para pedir la renuncia de la fiscal General Luz Adriana Camargo por demoras en investigaciones",
    "fuente": "Infobae",
@@ -272,6 +278,12 @@
    "fecha": "2026-11-17T08:00:00.000Z"
   },
   {
+   "titulo": "Fiscal que investigó el Proceso 8.000 será imputado por delito contra la administración pública",
+   "fuente": "Revista Semana",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVGNkaVBuVHFFWF96VGN3RXZPeVE0ZlVxY0kwY2hRczNLTEhtTjhfcnFkNHEtNVpIb0FyUkI4TjlrZTg1Q2VCRGQtdm5iMVlTRTJZWGVhMTFlalJhZVZvcDkxbDI3OFJaOGpZbmJ4dGhYemlGdFppWUVleWlrcWFPUkhPZVc5NXBqeTYtRjdvRFBvdnU2bXVZaVBpTTZQa0pzNU5rZ0tnYjVOdVBOQ3B1Y0taNHRGVU0tTG9DeDBXcExJaE1sYnRnLWxhTjA2Xy0xb2pqSmloNEl5NFhqODdSakZCUzM?oc=5",
+   "fecha": "2026-11-17T08:00:00.000Z"
+  },
+  {
    "titulo": "Oficialismo exige la renuncia del fiscal general y de la defensora de los Habitantes",
    "fuente": "Delfino.cr",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3FUbWd6T2lhakViZmxJYm9DX3VVdDRTaUJaWjBqNm54ekdVY0pkUHhhendtSUdRRzVUcmJEZm9vRGVDdUFHcmhjQkVxMWE3MDFPdGFRUlVBV3pweVhfSU82UTNlNTNXdjJ5eExQUmxmdzROVmJVNkdkRmlva25kaGpERUh0bmswZTRwanVhc1JndTFLMGs4akJGSXBjN1ZmeWxIVVRkVDdrYS1hdURzaQ?oc=5",
@@ -468,18 +480,6 @@
    "fuente": "Infobae",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNUlsNkRlS0o1ZGdPUDhzSm5fLV9jZjEza1FTbzB3bUNidFg3cWFzTm1WNHdPZVFBVDM4dDRFcHZ6d3NFWlI0U0NFdVpBTElOeWZqRlRjc2g2cmZqeHJvZzJXaEpRMEtkOU0wZnVia1BsMGZRYTNQb0Mxal8xeDJQUW1KTVl5UFA4VlhmX3kxTVptMWJFZDVVVU83TF9wYS04anJmT1F2QkN1OTlKQUZfSmlfVFhoeVBrQlR4dXVhNmpJMHpmRTlFR2Y3WVNfdjNMTVY2QnRuVGJ3WDlMbGNXQ1piNTIxSUdURllablBmekIzLUlGTnJVQVBNcTB5bG9sSmfSAZwCQVVfeXFMTzdPMjJoQjlxRk1QTXZSVVh4SWFCWnZtNGlINXVjUWlDZFVZQTJDdGFCUTQtSkp5OUEtb21IYzRsM3hQWVMxN0RIOTFuRXQtRHczc1Y1UlVvN3FLLWIyNHJhcWxoeGRNaDJGbHZzSXdDMWUyUHRWSXMtcUpkekptRlJPeGFKZUdDUnNJSHVlWnNKUnhKQ281RXEtUGVnZDI0cTNDSHdFZU1JcXVsby1WWS1UY2xwSVJVOTNETFV1RHNCNDdscld5NXlNYXBPaWZ1eUJVSktyQWF4ZzFQR21VTXRhZHJZYkltajAxbEM5ZHEwZ2MwZndGU05oLUdTTTQxOVpkOWE0Mi1DSno1dEFHTF9Wc0tvYVpZOUFmY1o?oc=5",
    "fecha": "2026-11-07T17:08:00.000Z"
-  },
-  {
-   "titulo": "Gustavo Petro llamó a marchar el 19 de noviembre contra los impuestos a los alimentos en Colombia",
-   "fuente": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVWxFbldJel90VTJtMnJvd2Y0dmFNV19aaHZ3dkhiOGlLWVJadWFZTURkekRhWGpaNHpFcDJQREtoMnE5ZlEwMzQzampYWGcwOWFoQTVpM210VUZvaG4zRnl5NXloRUxPaG5YeHYyWVkwZlZYNldOWm02VGRpNy1QWkdzVDl0NzFsRnVqVWZCVkhqRWdVa1BIc1Z3LTJkNHdseVMxQ2RzSVZnMVVoVXByTVpYcFZKQ1RnZzdCeXpWQnBaYkowd1V1bFgwbG92ZHBTeXEzSU1aSUFad9IB9AFBVV95cUxQeFlDUHNRMGljOWV6WS10eVFUaTNhSGtnYmlVa2ZmNVVUV05ybVFwVHdCdWEzWDhJNEFNYzJMejdKdWFoS05SVFk5ODlwX1pfT0hvUWViUTNxcUI3cElxRExYYUIxaVM4MEpUc3FyaEQ4ZVFtdlVGbnY3MWJqQ2Z2dXdZcTZLQXlVZkdoYWpWRWE1akFQakc0TnVNak1KdEdlT2FQd25ocWJFM3k0Rkl4NnBPWlZ2Rk9mTzVZUkhxdjMzNWdjcGEzalJ4anBWMHlCdk1BaVZGSlV6dEVvMl9WQUhtdFFZRkxYaUpwdElMZlM2U3ZO?oc=5",
-   "fecha": "2026-11-07T17:03:00.000Z"
-  },
-  {
-   "titulo": "Golpe al ELN en Norte de Santander: Ejército y Policía incautaron 335 kilos de cocaína",
-   "fuente": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTlETlA3YWFwRmxkbGE2TTdURzdBWGtqcVJPYWxXemVDSUV4MUJ3Smo3QWpxcEo3ek5vZjFQMFc0TWNVUmlnVTIwQTRGamFySUhBSjltN285NjVIaVloTUJmQmhOOHg3MEM3ellSMG5iT29GaTl4dFJ6b3dqN1BVTmdKYUk3LTYtNlRDTlpoNWktMWJUTnZIdUtEcDRuZ194UVBJNU5BaEhoZmtxaGJyUXN1TklHVm0zVXhfM0k3azhIRFFaeHpJMUVn0gHkAUFVX3lxTFA4YTFsRkR6a052M0JFemFtVEdTVkFKdmRfbmdfR011Z1lzLWdFUkY0YUlLYUcySHZrS01tNzVpMjdtZ25iM01VblRCN3BiX1N2UXFqWGRmSWlIWHRzWjlPNktPQTFITVg2NjZDcHRRUGF4akpoZkRCUUtja0syUC1iZE1xUUlRWGNESW5rMll2a05aamNrZWVSS0FJaHNGS1hDTHA4eWxCVGNuYl9NYkZpa3B6ZEFHWUdVeXhDYTExbDNQRkY0eDV2OWEySjdlMHhYM1dIUkN4Rmw3LTg1MVhHWm5XMg?oc=5",
-   "fecha": "2026-11-07T16:52:00.000Z"
   }
  ]
 }
