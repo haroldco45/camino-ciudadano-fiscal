@@ -1,6 +1,12 @@
 {
- "actualizado": "2026-12-08T20:59:16.444Z",
+ "actualizado": "2026-12-09T19:11:46.753Z",
  "noticias": [
+  {
+   "titulo": "Capturaron en Bogotá a la exfiscal Angélica Monsalve: Venezuela la reclama por presunta corrupción",
+   "fuente": "Pulzo",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkhFWjhmdXpZRWlCNmtZOG1GSnZtMVhMam5RMDlsdlJCb1NTNUs1Um1tX0p1ckZhM2V2bHVCNmxUVUNBNFQza0N2czVHV3JLd0JUZjJ4MVFDNXNfU24wUnZubmtYYzY3Nk9RTHJXb2ZaOWFHbVhjZzN2MnVfTHhiU0RIZWdkbmZ5alJKTGVreW1Ib0Z6SmRnV1gxVG42ak9BNlRTSGU0eUxrOUHSAbABQVVfeXFMUE51U2pRM0NEYllHcHk3NWk0WE5Cb1lvbGZ2MnJPYXVzaGhLMU5ZaG5ybEFwWGlXa2dTc3haclBxQ3VFc3haOFZzd2tKRjdEcEVsSWNQUEtjV0R6emE4X0F5OWtTdHRRNVIzWkJRRXNYd25GZUR4TFlPaFJyeU1PSnhfSUVXcnpPTWtEa1VzXy1LM09sTW5sTTUwbEM4UkFsOGJXZENBSU1ITmJKWVE3RjY?oc=5",
+   "fecha": "2026-12-09T17:51:53.000Z"
+  },
   {
    "titulo": "Familiares de joven guajira asesinada convocan velatón frente a la Fiscalía",
    "fuente": "La Guajira Hoy.com",
@@ -350,6 +356,12 @@
    "fecha": "2026-11-12T03:32:00.000Z"
   },
   {
+   "titulo": "‘Hacker’ del gobierno Petro se habría reunido con la fiscal Luz Adriana Camargo, según informe reservado",
+   "fuente": "La Linterna Azul",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZEJFTF9QMFpIWkdrM29MT0pFTXVldmwyZDQ1d3BaeDd6dlJjWUhBX3h3WlZxaDZPUElZVWhBOWZha1puNFdoYVJTaXI3WnBnMjU2blVRdkhLaWVMZXVCTnFTRlp6Z1ZlQWtGOTlOTlR2TVR6eEhLUXBFUDhMUnM0dEtTM3pjWmFPZVZEdVk3RXQtNUJMaVV5T3VObnhZelZLQkNIdGN5OVI4QmR0akgycF9CU21CcG52WVJLQkNYOHJTZDdZOGxXdER5N3pMQWdjNTZfTUpLS0EzUklKWEIwLXVqVUZkdw?oc=5",
+   "fecha": "2026-11-10T08:00:00.000Z"
+  },
+  {
    "titulo": "Fiscal Luz Adriana Camargo niega haberse reunido con Carlos Andrés Oyola, acusado de ser el hacker del gobierno Petro",
    "fuente": "El País",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQV004b28tWW91X1E4aHM2WXpLanRtSUhoYzk4R1FLNUpsa3dlQnRMRjZxdzlVb2htYWJRT1V5NGZEREtRSG13dmpSaENScXMyZHJKc0JIQTROVHpTdlN5N2R4NGxzXzJYdWFXWkIyZ1N1RnZvWW1ydEZBc0JTVzJ5UEFQSDFCS3JfMTZBSGtJWldDUnRtMU4wU1doaFBmVVVCSmN6M19tdThoRVlFaGFfVzduRVlLdTE2Z0pfaVVfSFdtbC1rQ21rdTJkT3NfMFljTktvcHlBWVRJREdsdmtHckhMZDJfQ2pBT1ZhUGFkbFRHbmtSUjlGNGRlN29BVzBONmfSAYcCQVVfeXFMTU5uV2FRaEd6al8wb0d3UHI2c1RndHFxQ0FjT01tYzB6Z2hIdEVKbFR5VDltcmpyV21qM2VlQzJnM2M2SUNlMjdUVEtMY0lPYmRiUm5LOWwxZHRKVWc4OHFsTTh1WEphNmFWUlVxQ0NkRWpHeC1COHFlZTNZX2VwV3ZoSGJGRUpURV9nY3dvMXpsSXpUbkxUUmxZZG9mMHVmZTRUVW1vd0RCWnRMRjQwVFluZ3hBODFPaDF0Tnh4NUgtaGhxSEdxNXdGSjVEb3F4MEpMWnlPM3poNnpRUW1ub3FJTXZPTkFmYk5sM0VISjRaRm90QTZKaWV0cnhVbC1OZDQtb05sUWc?oc=5",
@@ -372,12 +384,6 @@
    "fuente": "Noticias Caracol",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS0Y0RmZjWUl5bzhqQ3ItVjhZV21DOFVYRGVWRTd6QTgyVlN6VTllQjkxYUF1U08wR191eF9UeUpxQWR1Z2VPRThvU21rbF9jVV96aVExNzZuN3RvMS05cnNGZm9BTzl0aGYzRFBtWkYyNHpiRE1qT1djbnFtWm41OE5QWEZsMWdyOXE0cDI4ZFlIUlRjSUk2a1phTTBCajdGek9ZcmZNMHF1d2VuUVBoWFBfTXRZb2RkaUxhS2RXNjM2dW4t0gHSAUFVX3lxTE9kVXNFLWNaSHFKcFQ3dlk4eVdiWVBjNXRKcFVDRXZpNjFGc3FFYm1tcnlrNXUtVnZweUFWbmp2Umo4UkZzbk9UUEx5RmRtbG1zeTlZbUl0TmpVbXpxZE5YX2xpQk9MeDdsclBxcGpHTTNTRDNYNWdpLTFQVGZMeFk1bnpPem8wMHFNMVFKa21EV2pFTDBWWXpaX0EwdzlWRFdNV1dmaEF1TkNJbXFMeWxPeGJPaTFYMEQ0aUtnV252VUx1VElOUWRmZmVjN3JRcDdkQQ?oc=5",
    "fecha": "2026-11-09T18:14:54.000Z"
-  },
-  {
-   "titulo": "‘Hacker’ del gobierno Petro se habría reunido con la fiscal Luz Adriana Camargo, según informe reservado",
-   "fuente": "Revista Semana",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQY2xtRGJ1VGlRMXdPRFVEN3ZNMWEtc2FSWEs0ODA5TUc5X2YxU3ZWMDcwX0diUDhJb1dqVzc2SThWbUxMQ3JWcEYwSkNiLUd6Skl0bXlhNXhyQ3U0STNOck0wd3Vuc25Gal9HTVFacDZBWHZESHdDdVB6MUJDX0NDczBBcF9FZkJLWGY2Yl9QVUdkeXdpNzVyU1dVcjJFb3g0dkc0OGVQb2p6eVp3dGdPYTBrM1ZDa0lCTDI2OUxISzBiUWxNQzFhYXZYX2JGQTNmeFZaOTRkZkR1MWoxVWw3UjlTaW9jMDR0TXRKZdIB8gFBVV95cUxQSFp2b3lOXzRvS3lYRC1sY203c29YQ2lJdWxTLTFyTkR0M2Q3WmozeUx6SGxQajRjV28tSVpuSG5GMHhFRWtoeG00cUUzRUt1S3p6bTZmbUlmZzJsc2xqNU11TmxGYnNYelpRLTF6eDczQ19nYkVraUx2cWNDWHBldC1XTjFfaWxvY1pIRHVXU1JCNWVUckRkSzdycVBnSE1fVHVsNDhIa3dtZ2Nib09Ca3RORXhxc1Z2M0JmNFBfeElRVDc2cEFYVGVaWktNcmFpV2pMWFhBNXRXLTdwQVd4dnRwN3licVNwYU91V01xd0t5UQ?oc=5",
-   "fecha": "2026-11-09T12:41:03.000Z"
   },
   {
    "titulo": "Fiscal General dijo que nunca se reunió con Carlos Oyola, hacker del gobierno Petro",
@@ -474,12 +480,6 @@
    "fuente": "Infobae",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaHY5ZzRNZHpnLUxaM3JjM0Q3Mk1fWFRRZ2xkbnNUSWVvQXg2M21NRVVIaERJbnlMQzYzaEhqYUg4ZFZiRWlCZjhQZVhhMkxURTFoV0lyWWNXS0NJZmFCUjN6Q2VrWlVneWVsRklORWFOS1plZEFVOVJPbXFWUTE5ZTNRRlRSN0kyN3RRMlpNVUp6bTllLWg2Y3ltaUZmUER2U2hkUnlVbUlLeXpZa0liRzRUamJITFBXazBfekYydTNxZ3RsVW5jUldQREVjSG5yQVBqOVNrLVhfdzNCMERWSERpSDVBTWVXX2hV0gGGAkFVX3lxTE80cEhTOVhvYWFxdEYwNlVGOHZuOUU2MmZycWx3U01WOTBXdi1QaHRhN2NVU1QzN2FMMENWSC1NWkxBUWs2ZF9BQmRzblBMdm9rNExweVdKT3lJcGlfVmRrbi1jRWRSUU95cXVyYy1pQ05TWUhEUDdLYUV4azZKTFcycEVVNGhLN1JkRGxMLUxmSE8xeTV5aEx3eFp0MmdPZkZJeV9KYVdhRnRTRjVQeG1vVjNDbTA2bVN2QUk1a1pBSFRXR2pPajNXZ3dmNnRIQmR3cjZPVF9tbkdZYk1VV1B4aFVvZGxsTzl3Mk1vTE4xb1YxMGlQa1NCQ0dCR2tJbkdhTGZJeVE?oc=5",
    "fecha": "2026-11-07T17:36:00.000Z"
-  },
-  {
-   "titulo": "Gobierno de los EE. UU. alertó ciudadanos que piensen viajar a Cartagena durante celebración del Día de la Indepencia",
-   "fuente": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQ3ZZV2lZSS15enNHY19QWlI2ZGRKd3c5elplV3Q3My1scHVIQVc1dFh1X1JCZlBpREczNkZMRVFPeVVtNzNtOGxfalhPazYyWlA1VjYwQ2Q1Ujk0U3ZidEc4cmtaS05UTXB3OFFJaEFrMGZ0ZEpDSExyZmZldFlCbGpTUnFabVNwaVZwdkdvVEg4SDhVdmlCNFFGU1Y0dGdIZFkyZ1U1dkdiM3dNWjVDYUNVQjM3cGZhTGUwa1RwWDBkSG9DZEJBeENYX05OM3lqZm5KeG5FLUF2SXkxeUVSN0RSbFdnMnBha291LVJsT0tmQQ?oc=5",
-   "fecha": "2026-11-07T17:14:00.000Z"
   }
  ]
 }
