@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T13:34:10.478Z",
+ "actualizado": "2026-12-17T22:36:36.162Z",
  "noticias": [
   {
    "titulo": "Fiscalía confirma investigación contra Verónica Alcocer por señalamientos de Eva Ferrer sobre presunto narcotráfico",
@@ -66,6 +66,12 @@
    "fuente": "El País",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNb3ppRVhMVWtCVXY5WGpDZVhCcm04VXpMcjBwYjFKTnY3eTFucXF2SksxcHBZcU1FbTlNYVM1bzJhR2ozc0s1dy0zbUpsVFZiZHJya085a1pMU1N6N25wVnUyUTI4VVhpMDZ4YnNDam81d1BfeXFfMkp0V3pkVXJwbG84SHZmdWdpY2NCZ1hhVWJaWElaVFBBV0RtLTdoM2thMldYcE5mSHk0QXhIcnU4MWJpc1A2WDFseG43YmpNdE51U2lLdmlXWmZCcEZBWUdLWmZGQUlnV0dyUXYzUlR2ZUltWEdFd0HSAewBQVVfeXFMT0pKdmRpQjJTclYtRVBqTVZSZkk5S21XMEVmLWdpalRWMGpWWHBvV3JBdC1DOVNmQVlTdkFuUVRWR3Bqd1FGUEVJVTZiSHE4YzYwWFBzRmN1Qk1aQ1pkT0FYTU5TY2dtRno5eW1MNncxOUg3VDdVWEEzUzJzUzkzUXVIRVdqQjBubDRPVTItZ0U4U0wxZ2p4MFdha3ZtekIwbE9pZW9lc0pxeHFKZS1zQjJoUHNFc0JSN0Y3YVJNbTVkNzZrLU56VGJKck1ZMEItbzV4a3NIME1ITllaZDJKSXJZRXdTVnpmYk52dko?oc=5",
    "fecha": "2026-12-15T20:21:08.000Z"
+  },
+  {
+   "titulo": "Fiscalía abrió investigación por presuntos hechos de narcotráfico contra Verónica Alcocer",
+   "fuente": "CAMBIO Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOODJSd3JzZDdUWVRJa19PUUpadTR3dXBKbzNpb0dqbzVnaEYwamJOMV9EZ1VqdkhmUFpxTVVWRzJIMV90V1AzSUYtb3JGOWt0T2JyY3drbi1nT2FDM1k3dmowTURZdzdaalFpSE5aWXoxd0N1VXRnTlNEQkZkZTRUcFMxOHdDOWQtdHpqMUp6VHRFMGQxLUZNSlktRm1SREtkZzN6N0dXY0EycGk1UUVWVXNSU3pwXzZvdUp6SFFpMUtmN2xKeHJaam1vWHlCRDVVTGF0cA?oc=5",
+   "fecha": "2026-12-15T20:15:53.000Z"
   },
   {
    "titulo": "Fiscal General confirmó que no ha recibido solicitud de extradición para capturados por el atentado contra De la Espriella: hay avances investigativos",
@@ -474,12 +480,6 @@
    "fuente": "Revista Semana",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa0YycHF6MkFsR0VoNm81MzhMYUx6UU0xUm9aRFRNZl91aXFZemg5MDlrdFhvWi1SSkJvVThNeEkzWDdtYXZyR3FNN0lYdVFKaTNfWGZFNTdxTkVyTGpfTHVHN2EzSXVkcnRQVEtCTERVLTdXNTBrejdINGQtNEUydWJDQkJlZWFpaExiaWI4Q0pIcS0xZ2ZMOERMUkhRWFQtNVQ5RlRVUkoxc29XSS1RZjU2TVdmaEFXeElOaWlmUzRxbUdmNTByQldqSHU?oc=5",
    "fecha": "2026-11-13T02:12:16.000Z"
-  },
-  {
-   "titulo": "Fiscal celebró liberación de funcionarios secuestrados durante 18 meses por el ELN",
-   "fuente": "Caracol Radio",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR0RERHNRaUI0Nzd5V2E0YXRSR1N2Rl94bWpLdTNZQWF6cE9vMmpkLVEycnJWM3FYbXZZbmpaUGFfV1NKZ2ZLVGs2ZW5leWFlM0NUU2RIQnAxTHFKT0NOWV9WUXN4VEFDN3RzM3NTMTduWEJnRmp1ZTRvVno1LS14WGtMSndLLW9IbEF2a3JVR3pRZHl0S3J6cl8ya1cwWjVCQWlWLWo0S0I1M1JmWlZmZGxZQndrOWg00gHMAUFVX3lxTFB1RU9qdDVyLWlZb3VCZVBPc01YRnFlODEwdWlzTHpEajkzSGpqcjBidkNPTjBMeDZIb1VzRkRQRFZ3TE9LZXRoRzYyMS1PZEkxLTFzellJa3BVVHhPc0ZGSzhUODdndnFDQTNlaXNVZGRZN0l2cFpvSWRFa3NMNFZ5NWFiN0ZRcUhhRmt0SXNxLVNJci14NnhXRURHTnFjaVhhUUxNSE1UU3RiZS1sdHphdDhXN0QweUNfN2otcnhHc2RFcElhRVY4VHlEUw?oc=5",
-   "fecha": "2026-11-13T01:52:44.000Z"
   }
  ]
 }
