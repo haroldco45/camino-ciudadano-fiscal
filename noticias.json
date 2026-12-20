@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T14:56:33.620Z",
+ "actualizado": "2026-12-20T22:06:17.155Z",
  "noticias": [
   {
    "titulo": "Angélica Monsalve lanza fuerte advertencia a Luz Adriana Camargo por su situación judicial",
@@ -9,6 +9,12 @@
   },
   {
    "titulo": "Radican denuncia por presuntos dineros del narcotráfico en precampaña a la Alcaldía de Pereira",
+   "fuente": "Caracol Radio",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR0FsLTBXUUNRNnVFNXIxdGxaWVJVR1lfVTRxdDlydGh1VnU0djZNN0s1bnI1VUh2VkZucHJkVlNERUp5RFJDd1FRaE1kamxEVDBhTTVLRndCUlJVSVpMY1ltdG1EWW9hVDl5a0MwNlVzeWR5cWFJeVF5SVg4dG96S2NId0V3NmIzb2ZPMkNRcWNiVEt6MjZNX1FlQ0RpWkF5c2ZwQ0l4VFBLVDZQQmE5Zl9NWFdzazVYZ0RSMGZFOEQ2MlFtcTMxONIB3AFBVV95cUxQNVo1d0pGTmVaMV9hWkUxbmVoUmZJeTFuXzJaTV8yYlFqc295YW9TdlQtZk1BY1JJQmtzTmJKUUdWQS12ZlkwTmhsNEtzSGhxa1A3akM3cGhneVNWODdTWkRjTVprSlhjWkRUNFNLdVRWMi0xcmRRTGlzS0NPdFVydGxIcjdITThjTW9RcHJzdWlsdDF3VkZaeGhnX253TmY5TEQ4VGw5dkFfc0QzZWhUMTNDOFRNc2NMXzRVeGFiWWMwXzZUZGtuNkppNUU5MHkzWWE2SjliOHRZRzk3?oc=5",
+   "fecha": "2026-12-19T00:28:07.000Z"
+  },
+  {
+   "titulo": "Red de Veedurías denunció presuntos dineros del narcotráfico en precampaña a la Alcaldía de Pereira",
    "fuente": "Caracol Radio",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR0FsLTBXUUNRNnVFNXIxdGxaWVJVR1lfVTRxdDlydGh1VnU0djZNN0s1bnI1VUh2VkZucHJkVlNERUp5RFJDd1FRaE1kamxEVDBhTTVLRndCUlJVSVpMY1ltdG1EWW9hVDl5a0MwNlVzeWR5cWFJeVF5SVg4dG96S2NId0V3NmIzb2ZPMkNRcWNiVEt6MjZNX1FlQ0RpWkF5c2ZwQ0l4VFBLVDZQQmE5Zl9NWFdzazVYZ0RSMGZFOEQ2MlFtcTMxONIB3AFBVV95cUxQNVo1d0pGTmVaMV9hWkUxbmVoUmZJeTFuXzJaTV8yYlFqc295YW9TdlQtZk1BY1JJQmtzTmJKUUdWQS12ZlkwTmhsNEtzSGhxa1A3akM3cGhneVNWODdTWkRjTVprSlhjWkRUNFNLdVRWMi0xcmRRTGlzS0NPdFVydGxIcjdITThjTW9RcHJzdWlsdDF3VkZaeGhnX253TmY5TEQ4VGw5dkFfc0QzZWhUMTNDOFRNc2NMXzRVeGFiWWMwXzZUZGtuNkppNUU5MHkzWWE2SjliOHRZRzk3?oc=5",
    "fecha": "2026-12-19T00:28:07.000Z"
@@ -474,12 +480,6 @@
    "fuente": "El Meridiano",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYXk0Mmh3V1VwSWE3MlR1dHF3S2o2Vmc5Wm1DRDJDdmVURDhxdC1LaWxudFA5S016TDEyeF9CLUdnNFBtNm1rQ245RGVINmROc2JXNFY3cE9oTDFtUjQ1RmtocUR4WDl4NUlTcGtjaEVmRFlUbjdDbDE2ZUJMSGx6YmsxTnZxV0VQZi1jcGtuV0ZjZl83RHdCc0ZjRTA3QjRxSXJDejRsYXlvQVdMa2ZWd1BpRThhdTVoODdnelE1TlVodkdMQWlXR2JMd05zNTA?oc=5",
    "fecha": "2026-11-19T08:00:00.000Z"
-  },
-  {
-   "titulo": "Fiscal Luz Adriana Camargo recibió en su despacho al presidente De La Espriella: fue una reunión exprés",
-   "fuente": "El Tiempo",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT3JWYmNwZGpkaDNUdUxrX0Q5MGR4Wkk1SVA5ekFIOVhoZG1CMXVKT2Iza3VRYTYtT0JZcDBnd1phT0l2TV84TEJqdk5IdW85ODZ4SVducmQzeFFOMFcybDZtTk5YeHQ5Ym1PeDNrQlVEVDh1dktjQXVXMmdNaHllcXBVbGVrYVZHandVMmpFNEVBdUloaDVyMzFIZ0d5TlZURWdUV09ZWU1oMHFMX2lIYkhRWkZLaXVHNHJsdUZSNmxrMDRjOG1XOGVzdEVKMFRySlpSYko3eERCODEySk9DakktX2tkZkNON0l4eUcwa9IB9AFBVV95cUxNaWRNWU15UG1nVVdERWJQUUdzX3hQNGMwOUhGRVRSY1NjNjBRZU5mMmxPbVdySzU0SUlaYklQc1lub2dSdEkwbWVERzQxaTdORVozQm1qMjA5R2tJcUdxMTVSLWEyM25nemRGNU5iTWpVS0N6SkJlVW1obnZzenJFMU5qbURteVduRXR1dmNPSm9sRmdSd2VkSzBTb2xrSkxOYXF3TnNELWo0TnBxZklfUm9iRnJTLTdrOV9qQ0hFSHVHR09SWGFQMzJQcW5UVnJTSzk2ajlIUVNKakxpaXV6RnhxWWZIN2VzWG5JcXVHc2QxNkhU?oc=5",
-   "fecha": "2026-11-18T17:59:31.000Z"
   }
  ]
 }
